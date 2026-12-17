@@ -1,0 +1,65 @@
+[
+  {
+    "id": "e9640d2d-1dfe-422d-8145-ed6f848567aa",
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "createdAt": "2026-09-01T09:00:00.000Z",
+    "updatedAt": "2026-09-01T09:00:00.000Z"
+  },
+  {
+    "id": "35a7dcc6-740a-426c-815a-3297490ee513",
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 9.3,
+    "createdAt": "2026-09-01T10:00:00.000Z",
+    "updatedAt": "2026-09-01T10:00:00.000Z"
+  },
+  {
+    "id": "16e63d3d-bd3b-4b88-9ace-9afeff5089b3",
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9,
+    "createdAt": "2026-09-01T11:00:00.000Z",
+    "updatedAt": "2026-09-01T11:00:00.000Z"
+  },
+  {
+    "id": "a12a8b96-0a47-480c-989e-5eff38a4281c",
+    "title": "Parasite",
+    "genre": "Thriller",
+    "year": 2019,
+    "rating": 8.5,
+    "createdAt": "2026-09-01T12:00:00.000Z",
+    "updatedAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "25442199-94a4-4764-a6b1-b4f90aba719d",
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "year": 2001,
+    "rating": 8.6,
+    "createdAt": "2026-09-01T13:00:00.000Z",
+    "updatedAt": "2026-09-01T13:00:00.000Z"
+  },
+  {
+    "id": "7661f632-f501-429b-9586-6e46660ab08b",
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7,
+    "createdAt": "2026-09-01T14:00:00.000Z",
+    "updatedAt": "2026-09-01T14:00:00.000Z"
+  },
+  {
+    "id": "4dccd815-51da-4ac6-ac21-3dc1e8153f78",
+    "title": "Mad Max: Fury Road",
+    "genre": "Action",
+    "year": 2015,
+    "rating": 8.1,
+    "createdAt": "2026-09-01T15:00:00.000Z",
+    "updatedAt": "2026-09-01T15:00:00.000Z"
+  }
+]

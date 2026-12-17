@@ -1,0 +1,17 @@
+{
+  "name": "assignment1-movies",
+  "version": "1.0.0",
+  "description": "Movies REST API in pure Node.js (Assignment 1, Web Technologies 2)",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Yerulan Baimbet",
+  "license": "ISC",
+  "dependencies": {}
+}
